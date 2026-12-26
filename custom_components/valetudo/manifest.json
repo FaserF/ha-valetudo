@@ -29,7 +29,7 @@
     "homeassistant/vacuum/+/config"
   ],
   "requirements": [],
-  "version": "2026.8.0-dev0",
+  "version": "2026.8.0",
   "zeroconf": [
     {
       "type": "_valetudo._tcp.local."
