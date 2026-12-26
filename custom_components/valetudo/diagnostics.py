@@ -13,7 +13,17 @@ from homeassistant.helpers import entity_registry as er
 from .const import DOMAIN
 from .device_utils import is_valetudo_device, iter_devices
 
-REDACT_KEYS = {"api_key", "password", "token", "access_token"}
+REDACT_KEYS = {
+    "api_key",
+    "password",
+    "token",
+    "access_token",
+    "ip",
+    "mac",
+    "host_name",
+    "hostname",
+}
+ISSUE_KEYS_TO_REDACT = REDACT_KEYS | {"entry_title"}
 
 
 async def async_get_config_entry_diagnostics(
@@ -73,9 +83,6 @@ async def async_get_config_entry_diagnostics(
             {
                 "entity_id": state.entity_id,
                 "state": state.state,
-                "ip": state.attributes.get("ip"),
-                "mac": state.attributes.get("mac"),
-                "host_name": state.attributes.get("host_name"),
                 "device_id": ent_entry.device_id if ent_entry else None,
             }
         )

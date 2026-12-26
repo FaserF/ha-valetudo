@@ -23,6 +23,7 @@ from .device_utils import (
     iter_devices,
     setup_merge_maintenance,
 )
+from .pii_migration import async_sanitize_entry_and_registry
 from .services import async_setup_services
 
 _LOGGER = logging.getLogger(__name__)
@@ -34,6 +35,7 @@ async def _async_options_updated(hass: HomeAssistant, entry: ConfigEntry) -> Non
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
+    await async_sanitize_entry_and_registry(hass, entry, "Valetudo")
     entry_type = entry.data.get(CONF_ENTRY_TYPE)
 
     if entry_type == ENTRY_TYPE_ICONS:
