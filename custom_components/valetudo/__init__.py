@@ -49,6 +49,9 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         hass.data[DOMAIN][DATA_CONSUMABLE_MANAGER][entry.entry_id] = manager
         entry.async_on_unload(entry.add_update_listener(_async_options_updated))
 
+        from .backup_service import async_register_backup_service
+
+        async_register_backup_service(hass)
         await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
 
         if "unsubs" not in hass.data[DOMAIN]:
