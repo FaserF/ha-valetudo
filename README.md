@@ -1,28 +1,36 @@
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
-  <img src="https://opengraph.githubassets.com/1/FaserF/hass-valetudo" alt="hass-valetudo Banner" width="100%">
+  <img src="https://opengraph.githubassets.com/1/FaserF/ha-valetudo" alt="Valetudo Banner" width="100%">
 </p>
 <!-- ha-marketplace:exclude-end -->
 
-# hass-valetudo
+# Valetudo
 
 <!-- ha-marketplace:exclude-start -->
-[![CI](https://github.com/FaserF/hass-valetudo/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/hass-valetudo/actions/workflows/ci.yml)
-[![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/hass-valetudo/latest/valetudo.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/hass-valetudo/releases)
-[![GitHub Release](https://img.shields.io/github/v/release/FaserF/hass-valetudo?style=flat-square)](https://github.com/FaserF/hass-valetudo/releases)
-[![License](https://img.shields.io/github/license/FaserF/hass-valetudo.svg?style=flat-square)](LICENSE)
-[![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/hass-valetudo&category=integration)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/ha-valetudo/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/ha-valetudo/actions/workflows/ci.yml)
+[![Downloads](https://img.shields.io/github/downloads/FaserF/ha-valetudo/latest/valetudo.zip?label=Downloads&style=flat-square)](https://github.com/FaserF/ha-valetudo/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-valetudo?style=flat-square)](https://github.com/FaserF/ha-valetudo/releases)
+[![License](https://img.shields.io/github/license/FaserF/ha-valetudo?style=flat-square)](LICENSE)
+[![Home Assistant Marketplace](https://img.shields.io/badge/HA-Marketplace-blue?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-valetudo&category=integration)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=valetudo)
+[![Documentation](https://img.shields.io/badge/docs-Documentation-blue?style=flat-square)](https://faserf.github.io/ha-valetudo/)
 <!-- ha-marketplace:exclude-end -->
+
+Local cloud-free vacuum integration for Valetudo robots in Home Assistant.
 
 ## 🧭 Quick Links
 
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [📖 Repository](https://github.com/FaserF/hass-valetudo) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/hass-valetudo/issues) |
-| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+[📖 Docs](https://faserf.github.io/ha-valetudo/) · [✨ Features](#-features) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/ha-valetudo/issues) · [🏠 All HA Projects](https://faserf.github.io/hassio-addons/store/) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
 <!-- readme:header-end -->
+
+<!-- readme:docs-start -->
+## 📖 Website, Live Demo & Documentation
+
+> Explore the documentation at **[https://faserf.github.io/ha-valetudo/](https://faserf.github.io/ha-valetudo/)** — configuration guides, usage examples, and troubleshooting.
+
+[🛡️ Security](https://faserf.github.io/ha-valetudo/security/)
+<!-- readme:docs-end -->
 
 <!-- readme:custom-start -->
 > [!IMPORTANT]
@@ -113,14 +121,22 @@ Also, if you use `response_as_sensor` don't forget to set the `Response variable
 ### Home Assistant Marketplace (fka HACS) (Recommended)
 
 1. Open **Home Assistant Marketplace** (or **HACS**) in Home Assistant.
-2. Search for **wt-hass-valetudo** (or add `https://github.com/FaserF/hass-valetudo` as a custom repository).
+2. Search for **ha-valetudo** (or add `https://github.com/FaserF/ha-valetudo` as a custom repository).
 3. Download the integration and restart Home Assistant.
 4. Add the integration via **Settings → Devices & Services → Add Integration** (`valetudo`).
 
-> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://fabiseitz.de/ha](https://fabiseitz.de/ha)
+> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://faserf.github.io/hassio-addons/store/](https://faserf.github.io/hassio-addons/store/)
 
 <!-- ha-marketplace:exclude-end -->
 <!-- readme:install-end -->
+
+<!-- readme:ecosystem-start -->
+## 🌐 FaserF Ecosystem
+
+Part of the **FaserF Home Assistant Ecosystem** — discover more integrations and Supervisor apps in the **[Unified HA Store](https://faserf.github.io/hassio-addons/store/)**.
+
+[Store Listing](https://faserf.github.io/hassio-addons/store/ha-valetudo/) · [Browse All HA Apps & Integrations](https://faserf.github.io/hassio-addons/store/) · [Optional: HA Sentinel Docs](https://faserf.github.io/ha-sentinel/)
+<!-- readme:ecosystem-end -->
 
 <!-- readme:support-start -->
 ## ❤️ Support This Project
@@ -138,19 +154,11 @@ More sponsorship options: [https://github.com/sponsors/FaserF](https://github.co
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
-## 🤖 Autonomous Agent Commands
-
-Interact with `faserf-hermes-agent[bot]` in issues and pull requests:
-
-- `@faserf-hermes-agent review` — Request an on-demand automated code review.
-- `@faserf-hermes-agent resolve` — Request autonomous investigation and bugfix PR generation.
-- `@faserf-hermes-agent help` — Display supported commands and capabilities.
-
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/hass-valetudo/issues).
+Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/ha-valetudo/issues).
 
 ## 📄 License
 
-Distributed under the [MIT License](LICENSE).
+Distributed under the [Apache-2.0 License](LICENSE).
 <!-- readme:footer-end -->

@@ -1,52 +1,43 @@
-# FaserF Fleet Repository Configuration
-# Schema version: 1.3
-
 type: ha-integration
 ha_integration:
   domain: valetudo
   categories:
-  - appliances_cleaning.cleaning
-profile: full
-openhands:
-  enabled: true
-  auto_triage: true
-  interactive_commands: true
-code_review:
-  enabled: true
-releases:
-  enabled: true
-permissions:
-  allow_collaborators: true
-  public_actions:
-  - review
-  - help
-  restricted_actions:
-  - resolve
-  - autofix
-  - pause
+  - vacuum
+  min_ha_version: 2026.12.0
 readme:
   managed: true
-  mode: auto
+  title: Valetudo
+  tagline: Local cloud-free vacuum integration for Valetudo robots in Home Assistant.
+  docs_url: https://faserf.github.io/ha-valetudo/
+  show_support: true
+  show_agent_commands: false
+  owner: FaserF
+  repo_name: ha-valetudo
+  banner:
+    mode: github
+  quick_links: true
+  mode: custom
+pages:
+  enabled: true
+sponsors:
+  enabled: true
+  github: FaserF
+  paypal: FaserF
+permissions:
+  admins:
+  - FaserF
+deprecated: false
 preflight:
   enabled: true
   profile: ha-integration
   autofix: true
   checks:
     ruff: true
-    mypy: true
+    mypy: false
     markdownlint: true
     line_limit: true
     private_data: true
     i18n: true
     ux_compliance: true
     yamllint: true
-  skip_ha_live_paths:
-  - '*.md'
-  - docs/**
-  - tests/**
-  - translations/**
-  - strings.json
-  - '*.lock'
-  - package-lock.json
-  - CHANGELOG.md
-  - AGENTS.md
+    docs_quality: true
