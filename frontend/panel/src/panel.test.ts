@@ -6,10 +6,10 @@ const mockMeta = {
   domain: "valetudo",
   name: "Valetudo",
   version: "2026.8.0-dev0",
-  githubRepo: "FaserF/hass-valetudo",
+  githubRepo: "FaserF/ha-valetudo",
 } as HaRepoMeta;
 
-describe("hass-valetudo", () => {
+describe("ha-valetudo", () => {
   it("resolves initial panel route", () => {
     expect(resolveInitialPanelRoute({ startTab: "overview" }, "")).toEqual({
       tab: "overview",

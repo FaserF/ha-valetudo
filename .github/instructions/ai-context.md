@@ -1,8 +1,8 @@
-# AI Context & Instructions for hass-valetudo
+# AI Context & Instructions for ha-valetudo
 
 ## 🧬 Project DNA
 
-**Repository:** `hass-valetudo`
+**Repository:** `ha-valetudo`
 **Type:** Home Assistant Custom Integration
 **Domain:** `valetudo`
 **Description:** > [!IMPORTANT] > This is an **unofficial fork** of the official Home Assistant Valetudo integration. > Since the original repository often does not accept new Pull Requests, this fork was created to implement and maintain additional features for the community. This fork will be updated from the source branch, except the README.

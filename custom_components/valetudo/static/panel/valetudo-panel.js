@@ -305,9 +305,9 @@ var ie = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 	name: "Valetudo",
 	domain: "valetudo",
 	version: "2026.8.0-dev0",
-	githubRepo: "FaserF/hass-valetudo",
-	documentation: "https://github.com/FaserF/hass-valetudo",
-	issueTracker: "https://github.com/FaserF/hass-valetudo/issues",
+	githubRepo: "FaserF/ha-valetudo",
+	documentation: "https://faserf.github.io/ha-valetudo/",
+	issueTracker: "https://github.com/FaserF/ha-valetudo/issues",
 	codeowners: ["@hypfer", "@FaserF"],
 	license: "Apache-2.0",
 	credits: [],
@@ -315,12 +315,12 @@ var ie = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 		{
 			id: "overview",
 			title: "Overview",
-			html: "<p>  &lt;img src=&quot;https://opengraph.githubassets.com/1/FaserF/hass-valetudo&quot; alt=&quot;hass-valetudo Banner&quot; width=&quot;100%&quot;&gt;</p>\n<p><a href=\"https://github.com/FaserF/hass-valetudo/actions/workflows/ci.yml/badge.svg\" target=\"_blank\" rel=\"noopener noreferrer\">![CI</a>](https://github.com/FaserF/hass-valetudo/actions/workflows/ci.yml)</p>\n<p><a href=\"https://img.shields.io/github/downloads/FaserF/hass-valetudo/latest/valetudo.zip?label=Downloads%20(Current%20release\" target=\"_blank\" rel=\"noopener noreferrer\">![Downloads (Current release)</a>&amp;style=flat-square)](https://github.com/FaserF/hass-valetudo/releases)</p>\n<p><a href=\"https://img.shields.io/github/v/release/FaserF/hass-valetudo?style=flat-square\" target=\"_blank\" rel=\"noopener noreferrer\">![GitHub Release</a>](https://github.com/FaserF/hass-valetudo/releases)</p>\n<p><a href=\"https://img.shields.io/github/license/FaserF/hass-valetudo.svg?style=flat-square\" target=\"_blank\" rel=\"noopener noreferrer\">![License</a>](LICENSE)</p>\n<p><a href=\"https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square\" target=\"_blank\" rel=\"noopener noreferrer\">![Home Assistant Marketplace (fka HACS)</a>](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/hass-valetudo&amp;category=integration)</p>\n<p><a href=\"https://my.home-assistant.io/badges/config_flow_start.svg\" target=\"_blank\" rel=\"noopener noreferrer\">![Add to Home Assistant</a>](https://my.home-assistant.io/redirect/config_flow_start/?domain=valetudo)</p>"
+			html: "<p>  &lt;img src=&quot;https://opengraph.githubassets.com/1/FaserF/ha-valetudo&quot; alt=&quot;ha-valetudo Banner&quot; width=&quot;100%&quot;&gt;</p>\n<p><a href=\"https://github.com/FaserF/ha-valetudo/actions/workflows/ci.yml/badge.svg\" target=\"_blank\" rel=\"noopener noreferrer\">![CI</a>](https://github.com/FaserF/ha-valetudo/actions/workflows/ci.yml)</p>\n<p><a href=\"https://img.shields.io/github/downloads/FaserF/ha-valetudo/latest/valetudo.zip?label=Downloads%20(Current%20release\" target=\"_blank\" rel=\"noopener noreferrer\">![Downloads (Current release)</a>&amp;style=flat-square)](https://github.com/FaserF/ha-valetudo/releases)</p>\n<p><a href=\"https://img.shields.io/github/v/release/FaserF/ha-valetudo?style=flat-square\" target=\"_blank\" rel=\"noopener noreferrer\">![GitHub Release</a>](https://github.com/FaserF/ha-valetudo/releases)</p>\n<p><a href=\"https://img.shields.io/github/license/FaserF/ha-valetudo.svg?style=flat-square\" target=\"_blank\" rel=\"noopener noreferrer\">![License</a>](LICENSE)</p>\n<p><a href=\"https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square\" target=\"_blank\" rel=\"noopener noreferrer\">![Home Assistant Marketplace (fka HACS)</a>](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-valetudo&amp;category=integration)</p>\n<p><a href=\"https://my.home-assistant.io/badges/config_flow_start.svg\" target=\"_blank\" rel=\"noopener noreferrer\">![Add to Home Assistant</a>](https://my.home-assistant.io/redirect/config_flow_start/?domain=valetudo)</p>"
 		},
 		{
 			id: "quick-links",
 			title: "🧭 Quick Links",
-			html: "<p>| | | | |</p>\n<p>| :--- | :--- | :--- | :--- |</p>\n<p>| <a href=\"https://github.com/FaserF/hass-valetudo\" target=\"_blank\" rel=\"noopener noreferrer\">📖 Repository</a> | [✨ Features](#-features) | [📦 Installation](#-installation) | <a href=\"https://github.com/FaserF/hass-valetudo/issues\" target=\"_blank\" rel=\"noopener noreferrer\">🐛 Issues</a> |</p>\n<p>| <a href=\"https://fabiseitz.de/ha\" target=\"_blank\" rel=\"noopener noreferrer\">🏠 All HA Projects</a> | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |</p>\n<p>&gt; [!IMPORTANT]</p>\n<p>&gt; This is an <strong>unofficial fork</strong> of the <a href=\"https://github.com/Hypfer/hass-valetudo\" target=\"_blank\" rel=\"noopener noreferrer\">official Home Assistant Valetudo integration</a>.</p>\n<p>&gt; Since the original repository often does not accept new Pull Requests, this fork was created to implement and maintain additional features for the community. This fork will be updated from the source branch, except the README.</p>\n<p>This <code>custom_component</code> provides enhanced functionality for using Valetudo-enabled vacuum robots within Home Assistant.</p>"
+			html: "<p>| | | | |</p>\n<p>| :--- | :--- | :--- | :--- |</p>\n<p>| <a href=\"https://faserf.github.io/ha-valetudo/\" target=\"_blank\" rel=\"noopener noreferrer\">📖 Documentation</a> | [✨ Features](#-features) | [📦 Installation](#-installation) | <a href=\"https://github.com/FaserF/ha-valetudo/issues\" target=\"_blank\" rel=\"noopener noreferrer\">🐛 Issues</a> |</p>\n<p>| <a href=\"https://faserf.github.io/hassio-addons/store/\" target=\"_blank\" rel=\"noopener noreferrer\">🏠 All HA Projects</a> | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |</p>\n<p>&gt; [!IMPORTANT]</p>\n<p>&gt; This is an <strong>unofficial fork</strong> of the <a href=\"https://github.com/Hypfer/hass-valetudo\" target=\"_blank\" rel=\"noopener noreferrer\">official Home Assistant Valetudo integration</a>.</p>\n<p>&gt; Since the original repository often does not accept new Pull Requests, this fork was created to implement and maintain additional features for the community. This fork will be updated from the source branch, except the README.</p>\n<p>This <code>custom_component</code> provides enhanced functionality for using Valetudo-enabled vacuum robots within Home Assistant.</p>"
 		},
 		{
 			id: "features",
@@ -330,7 +330,7 @@ var ie = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 		{
 			id: "installation",
 			title: "📦 Installation",
-			html: "<h4>Home Assistant Marketplace (fka HACS) (Recommended)</h4>\n<p>1. Open <strong>Home Assistant Marketplace</strong> (or <strong>HACS</strong>) in Home Assistant.</p>\n<p>2. Search for <strong>wt-hass-valetudo</strong> (or add <code>https://github.com/FaserF/hass-valetudo</code> as a custom repository).</p>\n<p>3. Download the integration and restart Home Assistant.</p>\n<p>4. Add the integration via <strong>Settings → Devices &amp; Services → Add Integration</strong> (<code>valetudo</code>).</p>\n<p>&gt; 💡 <strong>Browse all FaserF Home Assistant integrations &amp; add-ons:</strong> <a href=\"https://fabiseitz.de/ha\" target=\"_blank\" rel=\"noopener noreferrer\">https://fabiseitz.de/ha</a></p>"
+			html: "<h4>Home Assistant Marketplace (fka HACS) (Recommended)</h4>\n<p>1. Open <strong>Home Assistant Marketplace</strong> (or <strong>HACS</strong>) in Home Assistant.</p>\n<p>2. Search for <strong>wt-hass-valetudo</strong> (or add <code>https://github.com/FaserF/ha-valetudo</code> as a custom repository).</p>\n<p>3. Download the integration and restart Home Assistant.</p>\n<p>4. Add the integration via <strong>Settings → Devices &amp; Services → Add Integration</strong> (<code>valetudo</code>).</p>\n<p>&gt; 💡 <strong>Browse all FaserF Home Assistant integrations &amp; add-ons:</strong> <a href=\"https://faserf.github.io/hassio-addons/store/\" target=\"_blank\" rel=\"noopener noreferrer\">https://faserf.github.io/hassio-addons/store/</a></p>"
 		},
 		{
 			id: "support-this-project",
@@ -345,7 +345,7 @@ var ie = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 		{
 			id: "contributing",
 			title: "🤝 Contributing",
-			html: "<p>Contributions, issues, and feature requests are welcome via the <a href=\"https://github.com/FaserF/hass-valetudo/issues\" target=\"_blank\" rel=\"noopener noreferrer\">issues page</a>.</p>"
+			html: "<p>Contributions, issues, and feature requests are welcome via the <a href=\"https://github.com/FaserF/ha-valetudo/issues\" target=\"_blank\" rel=\"noopener noreferrer\">issues page</a>.</p>"
 		},
 		{
 			id: "license",
