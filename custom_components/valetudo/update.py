@@ -167,6 +167,7 @@ class ValetudoUpdateEntity(FaserFUpdateEntityMixin, UpdateEntity, RestoreEntity)
         UpdateEntityFeature.INSTALL
         | UpdateEntityFeature.PROGRESS
         | UpdateEntityFeature.RELEASE_NOTES
+        | UpdateEntityFeature.BACKUP
     )
     _attr_should_poll = False
     _attr_update_percentage: int | float | None = None

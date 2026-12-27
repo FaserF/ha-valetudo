@@ -104,3 +104,7 @@ calibrate_water:
           max: 100
           step: 5
           unit_of_measurement: "%"
+create_backup:
+  name: Create Backup
+  description: Create a configuration or state backup archive under /config/backups.
+  fields: {}
