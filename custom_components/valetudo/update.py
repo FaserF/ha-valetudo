@@ -167,7 +167,6 @@ class ValetudoUpdateEntity(FaserFUpdateEntityMixin, UpdateEntity, RestoreEntity)
         UpdateEntityFeature.INSTALL
         | UpdateEntityFeature.PROGRESS
         | UpdateEntityFeature.RELEASE_NOTES
-        | UpdateEntityFeature.BACKUP
     )
     _attr_should_poll = False
     _attr_update_percentage: int | float | None = None
@@ -264,7 +263,11 @@ class ValetudoUpdateEntity(FaserFUpdateEntityMixin, UpdateEntity, RestoreEntity)
             user_agent="HomeAssistant-Valetudo-Integration",
         )
         if cache.latest_version:
-            self._attr_latest_version = cache.latest_version
+            from .update_base import clamp_latest_version
+
+            self._attr_latest_version = clamp_latest_version(
+                cache.latest_version, self._attr_installed_version
+            )
         if cache.release_url:
             self._attr_release_url = cache.release_url
         if cache.release_notes:

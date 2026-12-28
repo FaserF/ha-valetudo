@@ -107,6 +107,7 @@ except ImportError:  # pragma: no cover - minimal non-HA test envs
     class UpdateEntity:  # type: ignore[no-redef]
         _attr_has_entity_name = True
         _attr_in_progress: bool | int = False
+        _attr_update_percentage: int | None = None
         _attr_installed_version: str | None = None
         _attr_latest_version: str | None = None
         _attr_release_url: str | None = None
@@ -169,6 +170,14 @@ async def async_load_component_manifest(
     return await asyncio.to_thread(load_component_manifest, target_dir)
 
 
+def _build_update_entity_name(base_name: str) -> str:
+    """Append ' Update' once without creating duplicate '... Update Update' labels."""
+    clean = base_name.strip() or "Integration"
+    if re.search(r"\bupdate$", clean, re.IGNORECASE):
+        return clean
+    return f"{clean} Update"
+
+
 class FaserFIntegrationSelfUpdateEntity(UpdateEntity):
     """Native Home Assistant UpdateEntity that self-updates a custom integration."""
 
@@ -207,7 +216,9 @@ class FaserFIntegrationSelfUpdateEntity(UpdateEntity):
         self._attr_installed_version = self._installed
         self._attr_latest_version = self._installed
         self._attr_unique_id = f"{self._domain}_self_update"
-        self._attr_name = f"{self._manifest.get('name') or self._domain} Update"
+        self._attr_name = _build_update_entity_name(
+            str(self._manifest.get("name") or self._domain)
+        )
         self._attr_title = str(self._manifest.get("name") or self._domain)
         self._attr_entity_picture = (
             f"https://brands.home-assistant.io/_/{self._domain}/icon.png"
@@ -309,7 +320,7 @@ class FaserFIntegrationSelfUpdateEntity(UpdateEntity):
             exact_asset=self._asset_name, hass=self.hass, entry=self._entry,
         )
         res = self._cache.last_result
-        if res is not None and res.target is not None:
+        if res is not None and res.status == "available" and res.target is not None:
             self._attr_latest_version = (
                 normalize_version(res.target.tag_name) or res.target.tag_name
             )
@@ -351,10 +362,12 @@ class FaserFIntegrationSelfUpdateEntity(UpdateEntity):
 
         def _on_progress(event: ProgressEvent) -> None:
             if event.phase in ("downloading", "verifying", "installing"):
-                self._attr_in_progress = max(1, min(99, int(event.pct)))
+                self._attr_in_progress = True
+                self._attr_update_percentage = max(1, min(99, int(event.pct)))
                 self.async_write_ha_state()
 
-        self._attr_in_progress = 1
+        self._attr_in_progress = True
+        self._attr_update_percentage = 1
         self.async_write_ha_state()
         try:
             opts = getattr(self._entry, "options", None) or {}
@@ -380,13 +393,16 @@ class FaserFIntegrationSelfUpdateEntity(UpdateEntity):
                 self._attr_installed_version = new_ver
                 self._attr_latest_version = new_ver
             self._attr_in_progress = False
+            self._attr_update_percentage = None
             self.async_write_ha_state()
         except HomeAssistantError:
             self._attr_in_progress = False
+            self._attr_update_percentage = None
             self.async_write_ha_state()
             raise
         except Exception as exc:
             self._attr_in_progress = False
+            self._attr_update_percentage = None
             self.async_write_ha_state()
             raise HomeAssistantError(
                 f"Failed to install update for {self._domain}: {exc}"
