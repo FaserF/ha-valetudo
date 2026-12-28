@@ -9,11 +9,11 @@ on:
       - ".github/workflows/**"
       - ".github/ISSUE_TEMPLATE/**"
   schedule:
-    - cron: "27 5 * * 0"
+    - cron: "46 2 * * 0"
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-codeql
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' && github.ref != 'refs/heads/master' }}
+  cancel-in-progress: true
 
 permissions:
   security-events: write
