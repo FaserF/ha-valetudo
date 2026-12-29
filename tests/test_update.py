@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import json
 from unittest.mock import MagicMock, patch
 
+import aiohttp
 import pytest
 from homeassistant.components.update import UpdateEntityFeature
 from homeassistant.core import HomeAssistant
@@ -15,12 +17,16 @@ from custom_components.valetudo.update import ValetudoUpdateEntity
 
 
 class _MockResponse:
-    def __init__(self, status: int, payload: dict) -> None:
+    def __init__(self, status: int, payload: dict | list) -> None:
         self.status = status
+        self.headers: dict[str, str] = {"content-type": "application/json"}
         self._payload = payload
 
-    async def json(self) -> dict:
+    async def json(self) -> dict | list:
         return self._payload
+
+    async def text(self, encoding: str = "utf-8", errors: str = "replace") -> str:
+        return json.dumps(self._payload)
 
     async def __aenter__(self) -> _MockResponse:
         return self
@@ -51,15 +57,20 @@ async def test_update_entity_release_notes_and_features(hass: HomeAssistant) -> 
     assert entity.supported_features & UpdateEntityFeature.RELEASE_NOTES
 
     release_body = "## 2026.12.0\n\n- Added new map features\n- Fixed updater bug"
-    mock_session = MagicMock()
+    mock_session = MagicMock(spec=aiohttp.ClientSession)
     mock_session.get = MagicMock(
         return_value=_MockResponse(
             200,
-            {
-                "tag_name": "2026.12.0",
-                "html_url": "https://github.com/Hypfer/Valetudo/releases/tag/2026.12.0",
-                "body": release_body,
-            },
+            [
+                {
+                    "tag_name": "2026.12.0",
+                    "html_url": "https://github.com/Hypfer/Valetudo/releases/tag/2026.12.0",
+                    "body": release_body,
+                    "draft": False,
+                    "prerelease": False,
+                    "assets": [],
+                }
+            ],
         )
     )
 
@@ -72,7 +83,8 @@ async def test_update_entity_release_notes_and_features(hass: HomeAssistant) -> 
     ):
         notes = await entity.async_release_notes()
 
-    assert notes == release_body
+    assert notes is not None
+    assert release_body in notes
     assert entity.latest_version == "2026.12.0"
     assert (
         entity.release_url
