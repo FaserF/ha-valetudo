@@ -28,6 +28,11 @@
           "privacy_accepted": "I understand and accept this data processing",
           "sentinel_issues_opt_in": "Optional: Share redacted error & diagnostic reports via HA Sentinel",
           "sentinel_analytics_opt_in": "Optional: Share anonymous usage counters via HA Sentinel"
+        },
+        "data_description": {
+          "privacy_accepted": "Confirm that you have reviewed the data processing summary to complete setup.",
+          "sentinel_issues_opt_in": "Send redacted diagnostic and error reports to help improve this integration (opt-in).",
+          "sentinel_analytics_opt_in": "Send anonymous usage counters without personal data (opt-in)."
         }
       }
     },
@@ -82,6 +87,21 @@
           "dustbag_high_threshold_pct": "Dustbag full alert threshold (%)",
           "auto_reset_water_on_refill": "Auto-reset water tank on detach & reattach",
           "water_detach_reset_seconds": "Minimum detach duration for auto-reset (s)"
+        },
+        "data_description": {
+          "enable_consumable_tracking": "Enable estimated water tank, dustbag, and mop pad wear sensors when not provided natively.",
+          "model_preset": "Select a robot preset to pre-fill typical tank, bag, and flow-rate capacities.",
+          "water_tank_capacity_ml": "Total usable water tank volume in milliliters.",
+          "water_ml_per_m2_low": "Estimated water consumption per square meter on low flow.",
+          "water_ml_per_m2_medium": "Estimated water consumption per square meter on medium flow.",
+          "water_ml_per_m2_high": "Estimated water consumption per square meter on high flow.",
+          "dustbag_capacity_m2": "Weighted cleaned area before the dustbag or dustbin is considered full.",
+          "has_auto_empty_dock": "Whether the robot uses an auto-empty dock with a larger dustbag.",
+          "mop_pad_interval_m2": "Cleaned mopping area between mop pad washes or replacements.",
+          "water_low_threshold_pct": "Remaining water percentage at which the low-water alert triggers.",
+          "dustbag_high_threshold_pct": "Estimated fill percentage at which the dustbag-full alert triggers.",
+          "auto_reset_water_on_refill": "Automatically reset the estimated water tank level after the tank is detached and reattached.",
+          "water_detach_reset_seconds": "Minimum seconds the tank must stay detached before triggering an automatic refill reset."
         }
       }
     }

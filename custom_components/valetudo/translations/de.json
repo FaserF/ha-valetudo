@@ -28,6 +28,11 @@
           "privacy_accepted": "I understand and accept this data processing",
           "sentinel_issues_opt_in": "Optional: Geschwärzte Fehler- & Diagnoseberichte über HA Sentinel teilen",
           "sentinel_analytics_opt_in": "Optional: Anonyme Nutzungszähler über HA Sentinel teilen"
+        },
+        "data_description": {
+          "privacy_accepted": "Bestätige, dass du die Transparenz-Übersicht zur Datenverarbeitung geprüft hast.",
+          "sentinel_issues_opt_in": "Geschwärzte Diagnose- und Fehlerberichte senden, um diese Integration zu verbessern (Opt-in).",
+          "sentinel_analytics_opt_in": "Anonyme Nutzungszähler ohne personenbezogene Daten senden (Opt-in)."
         }
       }
     },
@@ -82,6 +87,21 @@
           "dustbag_high_threshold_pct": "Dustbag full alert threshold (%)",
           "auto_reset_water_on_refill": "Auto-reset water tank on detach & reattach",
           "water_detach_reset_seconds": "Minimum detach duration for auto-reset (s)"
+        },
+        "data_description": {
+          "enable_consumable_tracking": "Geschätzte Sensoren für Wassertank, Staubbeutel und Wischpad-Verschleiß aktivieren, falls nicht nativ vorhanden.",
+          "model_preset": "Roboter-Voreinstellung wählen, um typische Tank-, Beutel- und Durchflusswerte vorab auszufüllen.",
+          "water_tank_capacity_ml": "Nutzbares Gesamtvolumen des Wassertanks in Millilitern.",
+          "water_ml_per_m2_low": "Geschätzter Wasserverbrauch pro Quadratmeter bei niedriger Stufe.",
+          "water_ml_per_m2_medium": "Geschätzter Wasserverbrauch pro Quadratmeter bei mittlerer Stufe.",
+          "water_ml_per_m2_high": "Geschätzter Wasserverbrauch pro Quadratmeter bei hoher Stufe.",
+          "dustbag_capacity_m2": "Gewichtete Reinigungsfläche, bevor der Staubbeutel oder Behälter als voll gilt.",
+          "has_auto_empty_dock": "Gibt an, ob der Roboter eine Absaugstation mit größerem Staubbeutel nutzt.",
+          "mop_pad_interval_m2": "Gewischte Fläche zwischen Wischpad-Reinigung oder -Wechsel.",
+          "water_low_threshold_pct": "Restwasser-Prozentwert, ab dem die Warnung für niedrigen Wasserstand auslöst.",
+          "dustbag_high_threshold_pct": "Geschätzter Füllstand in Prozent, ab dem die Staubbeutel-Voll-Warnung auslöst.",
+          "auto_reset_water_on_refill": "Geschätzten Wassertank-Stand nach Abnehmen und Wiederaufsetzen automatisch zurücksetzen.",
+          "water_detach_reset_seconds": "Mindestdauer in Sekunden, die der Tank abgenommen sein muss, bevor automatisch zurückgesetzt wird."
         }
       }
     }
